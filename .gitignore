@@ -1,0 +1,24 @@
+# Build
+build/
+cmake-build-*/
+*.obj
+*.o
+*.exe
+*.pdb
+*.ilk
+
+# Qt generated
+moc_*
+ui_*
+qrc_*
+*.moc
+moc_*.cpp
+
+# Heartbeat lock files
+*.lock
+
+# IDE
+.vs/
+.vscode/
+CMakeSettings.json
+*.user
